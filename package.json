@@ -1,0 +1,51 @@
+{
+  "name": "@reneturcios/llms-txt-gen",
+  "version": "1.0.0",
+  "description": "Generate llms.txt and AGENTS.md for any repo from its README and package.json, so AI agents can read your project. Zero dependencies, one npx command.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "llms-txt-gen": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/llms-txt-gen.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/llms-txt-gen#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/llms-txt-gen/issues"
+  },
+  "keywords": [
+    "llms-txt",
+    "llms.txt",
+    "agents-md",
+    "ai-agents",
+    "documentation",
+    "cli",
+    "developer-tools",
+    "claude-code",
+    "cursor",
+    "codex",
+    "mcp",
+    "readme"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
